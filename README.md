@@ -2,7 +2,7 @@
 
 A six-rail linear supply (±5 V, ±12 V, ±15 V), revised from an earlier personal Proteus design. The Rev H layout prioritizes straightforward routing, accessible terminals and mechanical spacing over single-sided fabrication.
 
-![Two-layer routing](docs/revH_combined.png)
+![Complete directly wired circuit schematic](docs/schematic_wired.png)
 
 **Release:** Rev H — portfolio design review (not a fabrication release).
 
