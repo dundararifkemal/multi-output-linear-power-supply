@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "filename": "MultiOutputPowerSupply.kicad_pro",
+    "version": 1
+  },
+  "schematic": {},
+  "board": {},
+  "net_settings": {
+    "meta": {
+      "version": 3
+    }
+  },
+  "text_variables": {}
+}

@@ -1,0 +1,49 @@
+Reference,Value,Footprint,Status
+J1,CT / AC1 / AC2,PowerSupplyLocal:Terminal_3_P5.08,Provisional; physical part dimensions and pinout must be verified
+BR1,2W04G,PowerSupplyLocal:WOG_Logical,Provisional; physical part dimensions and pinout must be verified
+C1,2200u / 50V,PowerSupplyLocal:CP_D16_P7.5,Provisional; physical part dimensions and pinout must be verified
+C3,100n / 50V,PowerSupplyLocal:C_P5,Provisional; physical part dimensions and pinout must be verified
+C2,2200u / 50V,PowerSupplyLocal:CP_D16_P7.5,Provisional; physical part dimensions and pinout must be verified
+C4,100n / 50V,PowerSupplyLocal:C_P5,Provisional; physical part dimensions and pinout must be verified
+U1,L7805CV,PowerSupplyLocal:TO220,Provisional; physical part dimensions and pinout must be verified
+C17,330n / 50V,PowerSupplyLocal:C_P5,Provisional; physical part dimensions and pinout must be verified
+C5,10u / 50V,PowerSupplyLocal:CP_D6.3_P5,Provisional; physical part dimensions and pinout must be verified
+C11,100n / 50V,PowerSupplyLocal:C_P5,Provisional; physical part dimensions and pinout must be verified
+J2,+5V OUT,PowerSupplyLocal:Terminal_2_P5.08,Provisional; physical part dimensions and pinout must be verified
+D1,1N4007,PowerSupplyLocal:DO41_P10.16,Provisional; physical part dimensions and pinout must be verified
+D7,1N4007,PowerSupplyLocal:DO41_P10.16,Provisional; physical part dimensions and pinout must be verified
+U3,L7812CV,PowerSupplyLocal:TO220,Provisional; physical part dimensions and pinout must be verified
+C19,330n / 50V,PowerSupplyLocal:C_P5,Provisional; physical part dimensions and pinout must be verified
+C7,10u / 50V,PowerSupplyLocal:CP_D6.3_P5,Provisional; physical part dimensions and pinout must be verified
+C13,100n / 50V,PowerSupplyLocal:C_P5,Provisional; physical part dimensions and pinout must be verified
+J4,+12V OUT,PowerSupplyLocal:Terminal_2_P5.08,Provisional; physical part dimensions and pinout must be verified
+D3,1N4007,PowerSupplyLocal:DO41_P10.16,Provisional; physical part dimensions and pinout must be verified
+D9,1N4007,PowerSupplyLocal:DO41_P10.16,Provisional; physical part dimensions and pinout must be verified
+U5,L7815CV,PowerSupplyLocal:TO220,Provisional; physical part dimensions and pinout must be verified
+C21,330n / 50V,PowerSupplyLocal:C_P5,Provisional; physical part dimensions and pinout must be verified
+C9,10u / 50V,PowerSupplyLocal:CP_D6.3_P5,Provisional; physical part dimensions and pinout must be verified
+C15,100n / 50V,PowerSupplyLocal:C_P5,Provisional; physical part dimensions and pinout must be verified
+J6,+15V OUT,PowerSupplyLocal:Terminal_2_P5.08,Provisional; physical part dimensions and pinout must be verified
+D5,1N4007,PowerSupplyLocal:DO41_P10.16,Provisional; physical part dimensions and pinout must be verified
+D11,1N4007,PowerSupplyLocal:DO41_P10.16,Provisional; physical part dimensions and pinout must be verified
+U2,L7905CV,PowerSupplyLocal:TO220,Provisional; physical part dimensions and pinout must be verified
+C18,47u / 50V,PowerSupplyLocal:CP_D8_P3.5,Provisional; physical part dimensions and pinout must be verified
+C6,10u / 50V,PowerSupplyLocal:CP_D6.3_P5,Provisional; physical part dimensions and pinout must be verified
+C12,100n / 50V,PowerSupplyLocal:C_P5,Provisional; physical part dimensions and pinout must be verified
+J3,-5V OUT,PowerSupplyLocal:Terminal_2_P5.08,Provisional; physical part dimensions and pinout must be verified
+D2,1N4007,PowerSupplyLocal:DO41_P10.16,Provisional; physical part dimensions and pinout must be verified
+D8,1N4007,PowerSupplyLocal:DO41_P10.16,Provisional; physical part dimensions and pinout must be verified
+U4,L7912CV,PowerSupplyLocal:TO220,Provisional; physical part dimensions and pinout must be verified
+C20,47u / 50V,PowerSupplyLocal:CP_D8_P3.5,Provisional; physical part dimensions and pinout must be verified
+C8,10u / 50V,PowerSupplyLocal:CP_D6.3_P5,Provisional; physical part dimensions and pinout must be verified
+C14,100n / 50V,PowerSupplyLocal:C_P5,Provisional; physical part dimensions and pinout must be verified
+J5,-12V OUT,PowerSupplyLocal:Terminal_2_P5.08,Provisional; physical part dimensions and pinout must be verified
+D4,1N4007,PowerSupplyLocal:DO41_P10.16,Provisional; physical part dimensions and pinout must be verified
+D10,1N4007,PowerSupplyLocal:DO41_P10.16,Provisional; physical part dimensions and pinout must be verified
+U6,L7915CV,PowerSupplyLocal:TO220,Provisional; physical part dimensions and pinout must be verified
+C22,47u / 50V,PowerSupplyLocal:CP_D8_P3.5,Provisional; physical part dimensions and pinout must be verified
+C10,10u / 50V,PowerSupplyLocal:CP_D6.3_P5,Provisional; physical part dimensions and pinout must be verified
+C16,100n / 50V,PowerSupplyLocal:C_P5,Provisional; physical part dimensions and pinout must be verified
+J7,-15V OUT,PowerSupplyLocal:Terminal_2_P5.08,Provisional; physical part dimensions and pinout must be verified
+D6,1N4007,PowerSupplyLocal:DO41_P10.16,Provisional; physical part dimensions and pinout must be verified
+D12,1N4007,PowerSupplyLocal:DO41_P10.16,Provisional; physical part dimensions and pinout must be verified

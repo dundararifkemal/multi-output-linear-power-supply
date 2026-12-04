@@ -1,0 +1,12 @@
+nominal_50mA raw minima [22.59 22.61] max errors 0.249
+low_line_50mA raw minima [19.426 19.449] max errors 0.249
+high_line_50mA raw minima [24.992 25.017] max errors 0.249
+stress_100mA raw minima [17.935 17.975] max errors 0.601
+load_step_5_to_50mA raw minima [22.59 22.61] max errors 0.249
+legacy_12VAC_50mA raw minima [13.889 13.909] max errors 27.468
+PASS: six scenarios, six rails each; nominal outputs agree with analytical regulated-state formula within 5 mV.
+PASS: max-step halving difference 0.000058 V in final 50 ms.
+PASS: integrated KCL state residual 0.003614 V (sampled 0.1 ms).
+PASS: nominal has headroom; legacy 12 VAC correctly fails 15 V headroom.
+LIMITATIONS: no vendor model, loop stability, EMI, short-circuit thermal or hardware validation.
+

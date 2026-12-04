@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "PowerSupplyLocal") (type "KiCad") (uri "${KIPRJMOD}/PowerSupplyLocal.pretty") (options "") (descr "Provisional review footprints")))

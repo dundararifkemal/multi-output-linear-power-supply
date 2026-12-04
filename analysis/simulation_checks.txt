@@ -1,0 +1,5 @@
+PASS: six scenarios, six rails each; nominal outputs agree with analytical regulated-state formula within 5 mV.
+PASS: max-step halving difference 0.000058 V in final 50 ms.
+PASS: integrated KCL state residual 0.003614 V (sampled 0.1 ms).
+PASS: nominal has headroom; legacy 12 VAC correctly fails 15 V headroom.
+LIMITATIONS: no vendor model, loop stability, EMI, short-circuit thermal or hardware validation.

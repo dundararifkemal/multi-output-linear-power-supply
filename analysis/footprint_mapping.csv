@@ -1,0 +1,10 @@
+References,Part candidate,Standard KiCad footprint candidate,Review notes,Reference
+J1,Phoenix Contact 1715734,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal","5.08 mm pitch, 1.3 mm drill; local body follows 9.8 mm depth",https://www.phoenixcontact.com/us/products/1715734
+J2–J7,Phoenix Contact 1715721,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal","5.08 mm pitch, 1.3 mm drill; +Y cable face, 4.6 mm from pins",https://www.phoenixcontact.com/us/products/1715721
+U1–U6,ST L7805CV/L7812CV/L7815CV/L7905CV/L7912CV/L7915CV,Package_TO_SOT_THT:TO-220-3_Vertical,2.54 mm pitch; local pads differ from official; verify lead/drill size and tab potentials,https://sources.debian.org/data/main/k/kicad-footprints/9.0.2-1/Package_TO_SOT_THT.pretty/TO-220-3_Vertical.kicad_mod
+C1–C2,Nichicon UFW1H222MHD (candidate),Capacitor_THT:CP_Radial_D16.0mm_P7.50mm,"2200 uF 50 V; 16 mm diameter, 7.5 mm pitch; check ripple/lifetime",https://uk.farnell.com/nichicon/ufw1h222mhd/capacitor-alum-elect-2200uf-50v/dp/2782188
+"C18,C20,C22",Nichicon UPV1H470MGD1TD (candidate),Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,"47 uF 50 V; 8 mm diameter, 3.5 mm pitch; check ESR and status",https://www.nichicon.com/en-us/part/upv1h470mgd/8291/
+C5–C10,Panasonic EEA-GA1H100B (candidate),Capacitor_THT:CP_Radial_D6.3mm_P5.00mm,"10 uF 50 V; 5 mm formed lead pitch; verify seating and ESR",https://www.digikey.com/en/products/detail/panasonic-industry/EEA-GA1H100B/2513344
+"C3,C4,C11–C17,C19,C21","100 nF / 330 nF, 50 V THT",Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm,"Generic candidate 5 mm pitch, model smaller than reserved local body; select actual MPN before fabrication",https://kicad.github.io/footprints/Capacitor_THT.html
+D1–D12,1N4007 (DO-41),Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal,10.16 mm mounted pitch; check actual lead diameter and cathode,https://kicad.github.io/footprints/Diode_THT.html
+BR1,Vishay 2W04G-E4/51,PowerSupplyLocal:WOG_Logical,Custom square 5.08 mm lead grid; polarity must match actual package marks. No STEP model assigned.,https://www.vishay.com/docs/88528/2w005g.pdf

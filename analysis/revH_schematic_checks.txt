@@ -1,0 +1,3 @@
+PASS labels: 49 symbols, 106 pin/net mappings, 11 nets, 196 wires, 28 labels
+PASS wired: 49 symbols, 106 pin/net mappings, 11 nets, 227 wires, 11 labels
+PASS: exact equivalence of both schematics; wired names unique

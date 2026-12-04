@@ -1,0 +1,12 @@
+(footprint "CP_D16_P7.5"  (version 20240108) (generator "portfolio_review") (layer "F.Cu") (attr through_hole)
+(fp_text reference "REF**" (at 3.75 -9.2) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+(fp_text value "CP_D16_P7.5" (at 3.75 9.2) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+(fp_rect (start -4.25 -8) (end 11.75 8) (stroke (width 0.12) (type default)) (fill none) (layer "F.Fab"))
+(fp_rect (start -4.65 -8.4) (end 12.15 8.4) (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd"))
+(fp_circle (center 3.75 0) (end 11.87 0) (stroke (width 0.12) (type default)) (fill none) (layer "F.SilkS"))
+(fp_text user "+" (at -5.05 0) (layer "F.SilkS") (effects (font (size 0.8 0.8) (thickness 0.12))))
+(pad "1" thru_hole circle (at 0 0) (size 2.1 2.1) (drill 0.9) (layers "*.Cu" "*.Mask"))
+(pad "2" thru_hole circle (at 7.5 0) (size 2.1 2.1) (drill 0.9) (layers "*.Cu" "*.Mask"))
+
+(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D16.0mm_P7.50mm.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+)

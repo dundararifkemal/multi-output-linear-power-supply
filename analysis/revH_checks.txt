@@ -1,0 +1,9 @@
+PASS: one constant specified width per net {'AC1': {2.0}, 'AC2': {2.0}, 'GND': {1.3}, 'V12_NEG': {1.2}, 'V12_POS': {1.2}, 'V15_NEG': {1.2}, 'V15_POS': {1.2}, 'V5_NEG': {1.2}, 'V5_POS': {1.2}, 'VRAW_NEG': {1.3}, 'VRAW_POS': {1.3}}
+PASS: pad-to-pad min 0.690 mm, track-to-pad min 0.925 mm, track-to-track min 1.210 mm, courtyard-to-courtyard min 3.185 mm, heatsink envelope to other courtyards min 3.800 mm.
+PASS: 105 pads match both schematic netlists; 11 nets independently connected before any zone fill.
+PASS: 44083 same-layer pairs; min copper clearance 0.690 mm; edge 4.125 mm; washer envelope 5.074 mm.
+PASS: 48 footprint courtyards; 109 drilled holes; 4 mounting holes.
+PASS: 7 outward-facing terminal blocks; physical cable face 1.1–1.1 mm from board edge; cable approach unobstructed.
+PASS: six 20 x 10 mm provisional heatsink plan envelopes clear of other component courtyards (not a real heatsink fit test).
+PASS: 233 track segments; F.Cu 90, B.Cu 143; total 1855.56 mm; model path references on 47/48 footprints.
+NOT RUN: native KiCad ERC/DRC, 3D model loading, native zone fill, fabrication/thermal or real hardware checks. Local land patterns are not downloaded official footprints.

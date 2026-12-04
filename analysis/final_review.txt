@@ -1,0 +1,9 @@
+Final publication review — Rev H
+PASS: both schematic revision titles now H; preview titles synchronized.
+PASS: 6 off-board output captions replaced by 12 individual inside-board pin labels. Their mapping is derived from actual PCB pads, and their conservative text boxes clear component courtyards.
+PASS: all board-level silk text anchors are within Edge.Cuts.
+PASS: all PCB geometry and connectivity except graphic text unchanged.
+PASS: 48 physical component values and footprint IDs match both schematics. Primary PCB schematic UUID references match.
+PASS: independent serialized schematic and PCB checks rerun (see corresponding logs).
+PASS: all six numerical screening scenarios executed again; see simulation summary. Two stress/comparison scenarios retain expected failures.
+PENDING: native KiCad load, ERC, DRC, exact silk checks, manufacturer land patterns/3D, actual bridge markings, heat sink fit/thermal coupling, surge/fusing and hardware validation. SPICE deck not run.

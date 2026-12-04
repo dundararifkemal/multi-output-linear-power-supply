@@ -1,0 +1,73 @@
+* Multi-output linear power supply Rev H - behavioral screening model
+* No mains circuitry; isolated CT secondary only. Not a vendor model.
+* This deck was generated but NOT executed in LTspice/ngspice.
+.param VAC=18 ILOAD=0.05 RS=1.5 CF=1
+VA SA 0 SIN(0 {VAC*sqrt(2)} 50)
+VB SB 0 SIN(0 {VAC*sqrt(2)} 50 0 0 180)
+RA SA AC1 {RS}
+RB SB AC2 {RS}
+DB1 AC1 RAWP DGEN
+DB2 AC2 RAWP DGEN
+DB3 RAWN AC1 DGEN
+DB4 RAWN AC2 DGEN
+C1 RAWP 0 {2200u*CF}
+C2 0 RAWN {2200u*CF}
+C3 RAWP 0 {100n*CF}
+C4 0 RAWN {100n*CF}
+.model DGEN D(Is=5n N=1.8 Rs=0.15)
+* U1: positive 5 V, idealized dropout-limited pass device
+BREG1 RAWP V5P I={min(0.25,max(0,(min(5,max(0,V(RAWP)-3))-(V(V5P)))/0.25))}
+BIQ1 RAWP 0 I={0.006*min(1,max(0,(V(RAWP))/2))}
+C17 RAWP 0 {330n*CF}
+C5 V5P 0 {10u*CF}
+C11 V5P 0 {100n*CF}
+D1 V5P RAWP DGEN
+D7 0 V5P DGEN
+RL1 V5P 0 {5/ILOAD}
+* U2: negative 5 V, idealized dropout-limited pass device
+BREG2 V5N RAWN I={min(0.25,max(0,(min(5,max(0,-V(RAWN)-3))-(-V(V5N)))/0.25))}
+BIQ2 0 RAWN I={0.006*min(1,max(0,(-V(RAWN))/2))}
+C18 0 RAWN {47u*CF}
+C6 0 V5N {10u*CF}
+C12 V5N 0 {100n*CF}
+D2 RAWN V5N DGEN
+D8 V5N 0 DGEN
+RL2 V5N 0 {5/ILOAD}
+* U3: positive 12 V, idealized dropout-limited pass device
+BREG3 RAWP V12P I={min(0.25,max(0,(min(12,max(0,V(RAWP)-3))-(V(V12P)))/0.25))}
+BIQ3 RAWP 0 I={0.006*min(1,max(0,(V(RAWP))/2))}
+C19 RAWP 0 {330n*CF}
+C7 V12P 0 {10u*CF}
+C13 V12P 0 {100n*CF}
+D3 V12P RAWP DGEN
+D9 0 V12P DGEN
+RL3 V12P 0 {12/ILOAD}
+* U4: negative 12 V, idealized dropout-limited pass device
+BREG4 V12N RAWN I={min(0.25,max(0,(min(12,max(0,-V(RAWN)-3))-(-V(V12N)))/0.25))}
+BIQ4 0 RAWN I={0.006*min(1,max(0,(-V(RAWN))/2))}
+C20 0 RAWN {47u*CF}
+C8 0 V12N {10u*CF}
+C14 V12N 0 {100n*CF}
+D4 RAWN V12N DGEN
+D10 V12N 0 DGEN
+RL4 V12N 0 {12/ILOAD}
+* U5: positive 15 V, idealized dropout-limited pass device
+BREG5 RAWP V15P I={min(0.25,max(0,(min(15,max(0,V(RAWP)-3))-(V(V15P)))/0.25))}
+BIQ5 RAWP 0 I={0.006*min(1,max(0,(V(RAWP))/2))}
+C21 RAWP 0 {330n*CF}
+C9 V15P 0 {10u*CF}
+C15 V15P 0 {100n*CF}
+D5 V15P RAWP DGEN
+D11 0 V15P DGEN
+RL5 V15P 0 {15/ILOAD}
+* U6: negative 15 V, idealized dropout-limited pass device
+BREG6 V15N RAWN I={min(0.25,max(0,(min(15,max(0,-V(RAWN)-3))-(-V(V15N)))/0.25))}
+BIQ6 0 RAWN I={0.006*min(1,max(0,(-V(RAWN))/2))}
+C22 0 RAWN {47u*CF}
+C10 0 V15N {10u*CF}
+C16 V15N 0 {100n*CF}
+D6 RAWN V15N DGEN
+D12 V15N 0 DGEN
+RL6 V15N 0 {15/ILOAD}
+.tran 0 0.4 0 100u UIC
+.end
